@@ -1,5 +1,69 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>学会RSS統合</title><link>https://example.com/rss_output/combined.xml</link><description>複数フィードを統合したマスターRSS</description><atom:link href="https://example.com/rss_output/combined.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Tue, 01 Dec 2026 17:19:20 +0000</lastBuildDate><item><title>【日本小児・血液がん学会】【2026-12-01】AONS＆ISNCC2027 演題登録・参加登録受付中！
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>学会RSS統合</title><link>https://example.com/rss_output/combined.xml</link><description>複数フィードを統合したマスターRSS</description><atom:link href="https://example.com/rss_output/combined.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Wed, 02 Dec 2026 14:57:26 +0000</lastBuildDate><item><title>【日本小児・血液がん学会】【2026-12-02】日本医学会からのお知らせ
+令和8年11月30日付メールにて
+厚生労働省大臣官房厚生科学課、医政局研究開発政策課より周知依頼
+平素より大変お世話になっております。厚生労働省大臣官房厚生科学課、医政局研究開発政策課です。
+今般、令和8年8月27日に告示された「人を対象とする生命科学・医学系研究に関する倫理指針の一部を改正する件」（令和8年文部科学省・厚生労働省・経済産業省告示第１号）に伴い、本日付で「人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」が改訂されましたのでご連絡致します。
+ご了知の上、関係者等に周知徹底を図るとともに、その実施に遺漏なきようご配慮願います。
+・人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」の一部改訂について
+【以下、参考】
+各種倫理指針等は厚生労働省HPに掲載しておりますので適宜ご参照ください。
+○研究に関する指針について
+【お問合せ先】
+厚生労働省　研究倫理指針事務局
+〒100-8916　東京都千代田区霞が関1-2-2
+Tel：03-5353-1111(代表）
+E-mail：ethics@mhlw.go.jp
+【指針運用窓口】
+指針の運用に関する質問等がある場合、以下に掲げる３省の指針運用窓口のいずれにおいても受け付けます。
+なお、指針の本文やガイダンスなど、本件に関する一連の資料を以下の３省のホームページに掲載しておりますので、御参照ください。
+○文部科学省研究振興局ライフサイエンス課生命倫理・安全対策室
+住所：〒100-8959 東京都千代田区霞が関3-2-2
+電話：03-5253-4111（代表）
+E-mail：bio-med@mext.go.jp
+ホームページ：人を対象とする生命科学・医学系研究
+○厚生労働省大臣官房厚生科学課、医政局研究開発政策課
+住所：〒100-8916 東京都千代田区霞が関1-2-2
+電話：03-5253-1111（代表）
+E-mail：ethics@mhlw.go.jp
+ホームページ：研究に関する指針について
+○経済産業省商務・サービスグループヘルスケア産業課
+住所：〒100-8901 東京都千代田区霞が関1-3-1
+電話：03-3501-1511（代表）
+E-mail：bzl-ethics@meti.go.jp
+ホームページ：個人遺伝情報ガイドラインと生命倫理</title><link>https://www.jspho.org/files/oshirase/20261202.pdf</link><description>日本医学会からのお知らせ
+令和8年11月30日付メールにて
+厚生労働省大臣官房厚生科学課、医政局研究開発政策課より周知依頼
+平素より大変お世話になっております。厚生労働省大臣官房厚生科学課、医政局研究開発政策課です。
+今般、令和8年8月27日に告示された「人を対象とする生命科学・医学系研究に関する倫理指針の一部を改正する件」（令和8年文部科学省・厚生労働省・経済産業省告示第１号）に伴い、本日付で「人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」が改訂されましたのでご連絡致します。
+ご了知の上、関係者等に周知徹底を図るとともに、その実施に遺漏なきようご配慮願います。
+・人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」の一部改訂について
+【以下、参考】
+各種倫理指針等は厚生労働省HPに掲載しておりますので適宜ご参照ください。
+○研究に関する指針について
+【お問合せ先】
+厚生労働省　研究倫理指針事務局
+〒100-8916　東京都千代田区霞が関1-2-2
+Tel：03-5353-1111(代表）
+E-mail：ethics@mhlw.go.jp
+【指針運用窓口】
+指針の運用に関する質問等がある場合、以下に掲げる３省の指針運用窓口のいずれにおいても受け付けます。
+なお、指針の本文やガイダンスなど、本件に関する一連の資料を以下の３省のホームページに掲載しておりますので、御参照ください。
+○文部科学省研究振興局ライフサイエンス課生命倫理・安全対策室
+住所：〒100-8959 東京都千代田区霞が関3-2-2
+電話：03-5253-4111（代表）
+E-mail：bio-med@mext.go.jp
+ホームページ：人を対象とする生命科学・医学系研究
+○厚生労働省大臣官房厚生科学課、医政局研究開発政策課
+住所：〒100-8916 東京都千代田区霞が関1-2-2
+電話：03-5253-1111（代表）
+E-mail：ethics@mhlw.go.jp
+ホームページ：研究に関する指針について
+○経済産業省商務・サービスグループヘルスケア産業課
+住所：〒100-8901 東京都千代田区霞が関1-3-1
+電話：03-3501-1511（代表）
+E-mail：bzl-ethics@meti.go.jp
+ホームページ：個人遺伝情報ガイドラインと生命倫理</description><guid isPermaLink="false">https://www.jspho.org/files/oshirase/20261202.pdf#20261202</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本小児・血液がん学会】【2026-12-01】AONS＆ISNCC2027 演題登録・参加登録受付中！
 2027年8月5日（木）～7日（土）に、東京で「アジアがん看護学会・国際がん看護学会カンファレンス2027（AONS＆ISNCC2027）」が開催されます。
 本大会は、アジアがん看護学会（AONS）と国際がん看護学会（ISNCC）の初の合同国際学術集会であり、日本がん看護学会（JSCN）も主催団体として参画しています。
 「The Essence of Cancer Nursing: Innovation through Global Collaboration」をテーマに、世界各国のがん看護に携わる医療者・研究者が集い、がん看護の実践や研究に関する知見を共有し、国際的な交流を深める機会となります。
@@ -71,7 +135,7 @@ TEL：03-3595-2430（課直通）</title><link>https://www.jspho.org/files/oshir
 再生医療等研究推進室 
 東京都千代田区霞が関1-2-2 中央合同庁舎第5号館19階
 TEL：03-5253-1111（内線2587）
-TEL：03-3595-2430（課直通）</description><guid isPermaLink="false">https://www.jspho.org/files/oshirase/20261130a.pdf#20261130</guid><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate></item><item><title>【日本臨床薬理学会】【2026-12-01】第16回杉浦記念医療振興賞・振興助成募集のご案内</title><link>https://sugi-zaidan.jp/reward-new/</link><description>第16回杉浦記念医療振興賞・振興助成募集のご案内</description><guid isPermaLink="false">https://sugi-zaidan.jp/reward-new/#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本泌尿器科学会】【2026-11-30】「泌尿器科月間」啓発動画公開のお知らせ・ご活用のお願い</title><link>http://www.urol.or.jp/cms/files/info/592/%e3%80%8c%e6%b3%8c%e5%b0%bf%e5%99%a8%e7%a7%91%e6%9c%88%e9%96%93%e3%80%8d%e5%95%93%e7%99%ba%e5%8b%95%e7%94%bb%e5%85%ac%e9%96%8b%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%83%bb%e3%81%94%e6%b4%bb%e7%94%a8%e3%81%ae%e3%81%8a%e9%a1%98%e3%81%84.pdf</link><description>「泌尿器科月間」啓発動画公開のお知らせ・ご活用のお願い</description><guid isPermaLink="false">http://www.urol.or.jp/cms/files/info/592/%e3%80%8c%e6%b3%8c%e5%b0%bf%e5%99%a8%e7%a7%91%e6%9c%88%e9%96%93%e3%80%8d%e5%95%93%e7%99%ba%e5%8b%95%e7%94%bb%e5%85%ac%e9%96%8b%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%83%bb%e3%81%94%e6%b4%bb%e7%94%a8%e3%81%ae%e3%81%8a%e9%a1%98%e3%81%84.pdf#20261130</guid><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate></item><item><title>【日本医療薬学会】【2026-11-30】医療2026年度 申請受付のお知らせ： ・医療薬学専門薬剤師研修施設（基幹施設、連携施設）（第2期）認定申請受付中</title><link>https://www.jsphcs.jp/certification/clinical/apply/#sec-03</link><description>医療2026年度 申請受付のお知らせ： ・医療薬学専門薬剤師研修施設（基幹施設、連携施設）（第2期）認定申請受付中</description><guid isPermaLink="false">https://www.jsphcs.jp/certification/clinical/apply/#sec-03#20261130</guid><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate></item><item><title>【日本医療薬学会】【2026-11-30】がん2026年度 申請受付のお知らせ： ・がん専門薬剤師研修施設（基幹施設、連携施設）（第2期）認定申請受付中</title><link>https://www.jsphcs.jp/certification/oncology/apply/#sec-03</link><description>がん2026年度 申請受付のお知らせ： ・がん専門薬剤師研修施設（基幹施設、連携施設）（第2期）認定申請受付中</description><guid isPermaLink="false">https://www.jsphcs.jp/certification/oncology/apply/#sec-03#20261130</guid><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate></item><item><title>【日本医療薬学会】【2026-11-30】薬物2026年度 申請受付のお知らせ：・薬物療法専門薬剤師研修施設（基幹施設、連携施設）（第2期）認定申請受付中</title><link>https://www.jsphcs.jp/certification/pharmacotherapy/apply/#sec-03</link><description>薬物2026年度 申請受付のお知らせ：・薬物療法専門薬剤師研修施設（基幹施設、連携施設）（第2期）認定申請受付中</description><guid isPermaLink="false">https://www.jsphcs.jp/certification/pharmacotherapy/apply/#sec-03#20261130</guid><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-01】2026.12.01お知らせ【メンテナンス終了しました】会員マイページ サーバーメンテナンスについて</title><link>https://www.jspen.or.jp/news/information/【12-1（火）1000～1500】会員マイページ-サーバーメンテ</link><description>2026.12.01お知らせ【メンテナンス終了しました】会員マイページ サーバーメンテナンスについて</description><guid isPermaLink="false">https://www.jspen.or.jp/news/information/【12-1（火）1000～1500】会員マイページ-サーバーメンテ#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-01】2026.12.01部会のお知らせ医薬品経腸栄養剤の適正使用に向けての提言 ― 薬剤師に求められる役割 ―</title><link>https://www.jspen.or.jp/news/subcommittee-news/医薬品経腸栄養剤の適正使用に向けての提言-―-薬</link><description>2026.12.01部会のお知らせ医薬品経腸栄養剤の適正使用に向けての提言 ― 薬剤師に求められる役割 ―</description><guid isPermaLink="false">https://www.jspen.or.jp/news/subcommittee-news/医薬品経腸栄養剤の適正使用に向けての提言-―-薬#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-01】2026.12.01お知らせ第45回（2030年）学術集会会長選挙について</title><link>https://www.jspen.or.jp/news/information/第45回（2030年）学術集会会長選挙について</link><description>2026.12.01お知らせ第45回（2030年）学術集会会長選挙について</description><guid isPermaLink="false">https://www.jspen.or.jp/news/information/第45回（2030年）学術集会会長選挙について#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-01】2026.12.01お知らせ【JSPEN会員投票】第4回 患者さんのための見た目にも美味しい病院食コンテスト</title><link>https://www.jspen.or.jp/news/information/【jspen会員投票】第4回-患者さんのための見た目にも</link><description>2026.12.01お知らせ【JSPEN会員投票】第4回 患者さんのための見た目にも美味しい病院食コンテスト</description><guid isPermaLink="false">https://www.jspen.or.jp/news/information/【jspen会員投票】第4回-患者さんのための見た目にも#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-01】2026.12.01お知らせ2027年度 ESPEN年会費割引（ESPEN Blockmembership）のご案内</title><link>https://www.jspen.or.jp/news/information/2027年度-espen年会費割引（espen-blockmembership）のご案内</link><description>2026.12.01お知らせ2027年度 ESPEN年会費割引（ESPEN Blockmembership）のご案内</description><guid isPermaLink="false">https://www.jspen.or.jp/news/information/2027年度-espen年会費割引（espen-blockmembership）のご案内#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-11-30】2026.11.30お知らせ「NEWS LETTER」 Vol.6 No.3 発刊のご案内</title><link>https://www.jspen.or.jp/news/information/「news-letter」-vol-6-no-3-発刊のご案内</link><description>2026.11.30お知らせ「NEWS LETTER」 Vol.6 No.3 発刊のご案内</description><guid isPermaLink="false">https://www.jspen.or.jp/news/information/「news-letter」-vol-6-no-3-発刊のご案内#20261130</guid><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate></item><item><title>【日本消化管学会】【2026-12-01】第27回日本消化管学会教育講演会について</title><link>https://jpn-ga.or.jp/blog/ct_gakujutsu-kyoiku-shukai/11336/</link><description>第27回日本消化管学会教育講演会について</description><guid isPermaLink="false">https://jpn-ga.or.jp/blog/ct_gakujutsu-kyoiku-shukai/11336/#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本消化管学会】【2026-12-01】第23回日本消化管学会総会学術集会</title><link>https://jpn-ga.or.jp/blog/ct_gakujutsu-kyoiku-shukai/11331/</link><description>第23回日本消化管学会総会学術集会</description><guid isPermaLink="false">https://jpn-ga.or.jp/blog/ct_gakujutsu-kyoiku-shukai/11331/#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本頭痛学会】【2026-11-30】第54回日本頭痛学会総会開催記念ライトアップ実施のお知らせ
+TEL：03-3595-2430（課直通）</description><guid isPermaLink="false">https://www.jspho.org/files/oshirase/20261130a.pdf#20261130</guid><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate></item><item><title>【日本臨床薬理学会】【2026-12-01】第16回杉浦記念医療振興賞・振興助成募集のご案内</title><link>https://sugi-zaidan.jp/reward-new/</link><description>第16回杉浦記念医療振興賞・振興助成募集のご案内</description><guid isPermaLink="false">https://sugi-zaidan.jp/reward-new/#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本泌尿器科学会】【2026-11-30】「泌尿器科月間」啓発動画公開のお知らせ・ご活用のお願い</title><link>http://www.urol.or.jp/cms/files/info/592/%e3%80%8c%e6%b3%8c%e5%b0%bf%e5%99%a8%e7%a7%91%e6%9c%88%e9%96%93%e3%80%8d%e5%95%93%e7%99%ba%e5%8b%95%e7%94%bb%e5%85%ac%e9%96%8b%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%83%bb%e3%81%94%e6%b4%bb%e7%94%a8%e3%81%ae%e3%81%8a%e9%a1%98%e3%81%84.pdf</link><description>「泌尿器科月間」啓発動画公開のお知らせ・ご活用のお願い</description><guid isPermaLink="false">http://www.urol.or.jp/cms/files/info/592/%e3%80%8c%e6%b3%8c%e5%b0%bf%e5%99%a8%e7%a7%91%e6%9c%88%e9%96%93%e3%80%8d%e5%95%93%e7%99%ba%e5%8b%95%e7%94%bb%e5%85%ac%e9%96%8b%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%83%bb%e3%81%94%e6%b4%bb%e7%94%a8%e3%81%ae%e3%81%8a%e9%a1%98%e3%81%84.pdf#20261130</guid><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate></item><item><title>【日本医療薬学会】【2026-11-30】医療2026年度 申請受付のお知らせ： ・医療薬学専門薬剤師研修施設（基幹施設、連携施設）（第2期）認定申請受付中</title><link>https://www.jsphcs.jp/certification/clinical/apply/#sec-03</link><description>医療2026年度 申請受付のお知らせ： ・医療薬学専門薬剤師研修施設（基幹施設、連携施設）（第2期）認定申請受付中</description><guid isPermaLink="false">https://www.jsphcs.jp/certification/clinical/apply/#sec-03#20261130</guid><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate></item><item><title>【日本医療薬学会】【2026-11-30】がん2026年度 申請受付のお知らせ： ・がん専門薬剤師研修施設（基幹施設、連携施設）（第2期）認定申請受付中</title><link>https://www.jsphcs.jp/certification/oncology/apply/#sec-03</link><description>がん2026年度 申請受付のお知らせ： ・がん専門薬剤師研修施設（基幹施設、連携施設）（第2期）認定申請受付中</description><guid isPermaLink="false">https://www.jsphcs.jp/certification/oncology/apply/#sec-03#20261130</guid><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate></item><item><title>【日本医療薬学会】【2026-11-30】薬物2026年度 申請受付のお知らせ：・薬物療法専門薬剤師研修施設（基幹施設、連携施設）（第2期）認定申請受付中</title><link>https://www.jsphcs.jp/certification/pharmacotherapy/apply/#sec-03</link><description>薬物2026年度 申請受付のお知らせ：・薬物療法専門薬剤師研修施設（基幹施設、連携施設）（第2期）認定申請受付中</description><guid isPermaLink="false">https://www.jsphcs.jp/certification/pharmacotherapy/apply/#sec-03#20261130</guid><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-02】2026.12.02認定制度のお知らせ「NST専門療法士」 2026年度認定試験合格者の発表について</title><link>https://www.jspen.or.jp/news/certification-news/「nst専門療法士」-2026年度認定試験合格者の発表につ</link><description>2026.12.02認定制度のお知らせ「NST専門療法士」 2026年度認定試験合格者の発表について</description><guid isPermaLink="false">https://www.jspen.or.jp/news/certification-news/「nst専門療法士」-2026年度認定試験合格者の発表につ#20261202</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-01】2026.12.01お知らせ【メンテナンス終了しました】会員マイページ サーバーメンテナンスについて</title><link>https://www.jspen.or.jp/news/information/【12-1（火）1000～1500】会員マイページ-サーバーメンテ</link><description>2026.12.01お知らせ【メンテナンス終了しました】会員マイページ サーバーメンテナンスについて</description><guid isPermaLink="false">https://www.jspen.or.jp/news/information/【12-1（火）1000～1500】会員マイページ-サーバーメンテ#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-01】2026.12.01部会のお知らせ医薬品経腸栄養剤の適正使用に向けての提言 ― 薬剤師に求められる役割 ―</title><link>https://www.jspen.or.jp/news/subcommittee-news/医薬品経腸栄養剤の適正使用に向けての提言-―-薬</link><description>2026.12.01部会のお知らせ医薬品経腸栄養剤の適正使用に向けての提言 ― 薬剤師に求められる役割 ―</description><guid isPermaLink="false">https://www.jspen.or.jp/news/subcommittee-news/医薬品経腸栄養剤の適正使用に向けての提言-―-薬#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-01】2026.12.01お知らせ第45回（2030年）学術集会会長選挙について</title><link>https://www.jspen.or.jp/news/information/第45回（2030年）学術集会会長選挙について</link><description>2026.12.01お知らせ第45回（2030年）学術集会会長選挙について</description><guid isPermaLink="false">https://www.jspen.or.jp/news/information/第45回（2030年）学術集会会長選挙について#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-01】2026.12.01お知らせ【JSPEN会員投票】第4回 患者さんのための見た目にも美味しい病院食コンテスト</title><link>https://www.jspen.or.jp/news/information/【jspen会員投票】第4回-患者さんのための見た目にも</link><description>2026.12.01お知らせ【JSPEN会員投票】第4回 患者さんのための見た目にも美味しい病院食コンテスト</description><guid isPermaLink="false">https://www.jspen.or.jp/news/information/【jspen会員投票】第4回-患者さんのための見た目にも#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-01】2026.12.01お知らせ2027年度 ESPEN年会費割引（ESPEN Blockmembership）のご案内</title><link>https://www.jspen.or.jp/news/information/2027年度-espen年会費割引（espen-blockmembership）のご案内</link><description>2026.12.01お知らせ2027年度 ESPEN年会費割引（ESPEN Blockmembership）のご案内</description><guid isPermaLink="false">https://www.jspen.or.jp/news/information/2027年度-espen年会費割引（espen-blockmembership）のご案内#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-11-30】2026.11.30お知らせ「NEWS LETTER」 Vol.6 No.3 発刊のご案内</title><link>https://www.jspen.or.jp/news/information/「news-letter」-vol-6-no-3-発刊のご案内</link><description>2026.11.30お知らせ「NEWS LETTER」 Vol.6 No.3 発刊のご案内</description><guid isPermaLink="false">https://www.jspen.or.jp/news/information/「news-letter」-vol-6-no-3-発刊のご案内#20261130</guid><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate></item><item><title>【日本消化管学会】【2026-12-01】第27回日本消化管学会教育講演会について</title><link>https://jpn-ga.or.jp/blog/ct_gakujutsu-kyoiku-shukai/11336/</link><description>第27回日本消化管学会教育講演会について</description><guid isPermaLink="false">https://jpn-ga.or.jp/blog/ct_gakujutsu-kyoiku-shukai/11336/#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本消化管学会】【2026-12-01】第23回日本消化管学会総会学術集会</title><link>https://jpn-ga.or.jp/blog/ct_gakujutsu-kyoiku-shukai/11331/</link><description>第23回日本消化管学会総会学術集会</description><guid isPermaLink="false">https://jpn-ga.or.jp/blog/ct_gakujutsu-kyoiku-shukai/11331/#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本頭痛学会】【2026-11-30】第54回日本頭痛学会総会開催記念ライトアップ実施のお知らせ
     
 第54回日本頭痛学会総会の開催を記念し、熊本城のライトアップが実施されます。
 2026年12月3日（木）19:30〜20:30
@@ -85,4 +149,4 @@ TEL：03-3595-2430（課直通）</description><guid isPermaLink="false">https:/
 2026年12月4日（金）日没後〜
 さらに熊本県医師会館、済生会熊本病院、熊本赤十字病院、熊本大学病院、熊本医療センター、
 熊本市民病院も学会期間中を中心にライトアップが行われます。
-※ご参加の皆様は、ぜひ熊本の夜景とともにライトアップをご覧ください。</description><guid isPermaLink="false">urn:newsitem:0efec25ab3341be39aaefa5c021b2d0d92019a5e</guid><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate></item></channel></rss>
+※ご参加の皆様は、ぜひ熊本の夜景とともにライトアップをご覧ください。</description><guid isPermaLink="false">urn:newsitem:0efec25ab3341be39aaefa5c021b2d0d92019a5e</guid><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate></item><item><title>【日本循環器学会】【2026-12-02】第23回・第24回 PCASセミナー終了報告および当日の写真公開について</title><link>https://www.j-circ.or.jp/topics/itc_20261201/</link><description>第23回・第24回 PCASセミナー終了報告および当日の写真公開について</description><guid isPermaLink="false">https://www.j-circ.or.jp/topics/itc_20261201/#20261202</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item></channel></rss>
