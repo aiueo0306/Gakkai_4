@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>学会RSS統合</title><link>https://example.com/rss_output/combined.xml</link><description>複数フィードを統合したマスターRSS</description><atom:link href="https://example.com/rss_output/combined.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Fri, 04 Dec 2026 18:46:33 +0000</lastBuildDate><item><title>【日本小児・血液がん学会】【2026-12-03】第37回日本産婦人科・新生児血液学会学術集会のご案内
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>学会RSS統合</title><link>https://example.com/rss_output/combined.xml</link><description>複数フィードを統合したマスターRSS</description><atom:link href="https://example.com/rss_output/combined.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sat, 05 Dec 2026 01:35:36 +0000</lastBuildDate><item><title>【日本小児・血液がん学会】【2026-12-03】第37回日本産婦人科・新生児血液学会学術集会のご案内
 テーマ「臨床の問いから母と子の未来へ」
 会期：2027年6月4日（金）より5日（土）まで
 会場：東大寺総合文化センター
@@ -89,54 +89,4 @@ E-mail：ethics@mhlw.go.jp
 住所：〒100-8901 東京都千代田区霞が関1-3-1
 電話：03-3501-1511（代表）
 E-mail：bzl-ethics@meti.go.jp
-ホームページ：個人遺伝情報ガイドラインと生命倫理</description><guid isPermaLink="false">https://www.jspho.org/files/oshirase/20261202.pdf#20261202</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本小児・血液がん学会】【2026-12-01】AONS＆ISNCC2027 演題登録・参加登録受付中！
-2027年8月5日（木）～7日（土）に、東京で「アジアがん看護学会・国際がん看護学会カンファレンス2027（AONS＆ISNCC2027）」が開催されます。
-本大会は、アジアがん看護学会（AONS）と国際がん看護学会（ISNCC）の初の合同国際学術集会であり、日本がん看護学会（JSCN）も主催団体として参画しています。
-「The Essence of Cancer Nursing: Innovation through Global Collaboration」をテーマに、世界各国のがん看護に携わる医療者・研究者が集い、がん看護の実践や研究に関する知見を共有し、国際的な交流を深める機会となります。
-現在、演題登録および参加登録を受け付けております。
-がん看護に関する研究成果や実践報告を発表し、国内外の専門家と交流できる貴重な機会です。皆様からの多数の演題応募とご参加を心よりお待ちしております。
-＜開催概要＞
-- 大会名：アジアがん看護学会・国際がん看護学会カンファレンス2027（AONS＆ISNCC2027）
-- 会期：2027年8月5日（木）～7日（土）
-- 会場：有明セントラルタワーホール＆カンファレンス（東京都江東区）
-- テーマ：The Essence of Cancer Nursing: Innovation through Global Collaboration
-- 主催：アジアがん看護学会（AONS）、国際がん看護学会（ISNCC）、日本がん看護学会（JSCN）
-- AONS＆ISNCC2027 広報用ポスター
-＜演題登録・参加登録＞
-- 演題登録締切：2026年12月1日（火）
-- 早期参加登録締切：2027年4月30日（金）
-- 大会公式ホームページ：https://aonsisncc2027.com/
-＜お問い合わせ先＞
-AONS＆ISNCC2027 運営事務局
-株式会社JTBコミュニケーションデザイン
-E-mail：aonsisncc2027@jtbcom.co.jp</title><link>https://www.jspho.org/files/oshirase/20261201.pdf</link><description>AONS＆ISNCC2027 演題登録・参加登録受付中！
-2027年8月5日（木）～7日（土）に、東京で「アジアがん看護学会・国際がん看護学会カンファレンス2027（AONS＆ISNCC2027）」が開催されます。
-本大会は、アジアがん看護学会（AONS）と国際がん看護学会（ISNCC）の初の合同国際学術集会であり、日本がん看護学会（JSCN）も主催団体として参画しています。
-「The Essence of Cancer Nursing: Innovation through Global Collaboration」をテーマに、世界各国のがん看護に携わる医療者・研究者が集い、がん看護の実践や研究に関する知見を共有し、国際的な交流を深める機会となります。
-現在、演題登録および参加登録を受け付けております。
-がん看護に関する研究成果や実践報告を発表し、国内外の専門家と交流できる貴重な機会です。皆様からの多数の演題応募とご参加を心よりお待ちしております。
-＜開催概要＞
-- 大会名：アジアがん看護学会・国際がん看護学会カンファレンス2027（AONS＆ISNCC2027）
-- 会期：2027年8月5日（木）～7日（土）
-- 会場：有明セントラルタワーホール＆カンファレンス（東京都江東区）
-- テーマ：The Essence of Cancer Nursing: Innovation through Global Collaboration
-- 主催：アジアがん看護学会（AONS）、国際がん看護学会（ISNCC）、日本がん看護学会（JSCN）
-- AONS＆ISNCC2027 広報用ポスター
-＜演題登録・参加登録＞
-- 演題登録締切：2026年12月1日（火）
-- 早期参加登録締切：2027年4月30日（金）
-- 大会公式ホームページ：https://aonsisncc2027.com/
-＜お問い合わせ先＞
-AONS＆ISNCC2027 運営事務局
-株式会社JTBコミュニケーションデザイン
-E-mail：aonsisncc2027@jtbcom.co.jp</description><guid isPermaLink="false">https://www.jspho.org/files/oshirase/20261201.pdf#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本小児・血液がん学会】【2026-12-01】国立研究開発法人日本医療研究開発機構（AMED）
-成育疾患克服等総合研究事業　令和9年度公募について
-公募期間：令和8年11月13日（金） ～ 令和8年12月11日（金）正午〆
-研究開始予定：令和8年4月1日（予定）
-＜詳細は下記のHPをご確認ください＞
-https://www.amed.go.jp/koubo/03005/02/B_00023.html</title><link>https://www.amed.go.jp/koubo/03005/02/B_00023.html</link><description>国立研究開発法人日本医療研究開発機構（AMED）
-成育疾患克服等総合研究事業　令和9年度公募について
-公募期間：令和8年11月13日（金） ～ 令和8年12月11日（金）正午〆
-研究開始予定：令和8年4月1日（予定）
-＜詳細は下記のHPをご確認ください＞
-https://www.amed.go.jp/koubo/03005/02/B_00023.html</description><guid isPermaLink="false">https://www.amed.go.jp/koubo/03005/02/B_00023.html#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本臨床薬理学会】【2026-12-01】第16回杉浦記念医療振興賞・振興助成募集のご案内</title><link>https://sugi-zaidan.jp/reward-new/</link><description>第16回杉浦記念医療振興賞・振興助成募集のご案内</description><guid isPermaLink="false">https://sugi-zaidan.jp/reward-new/#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本医療薬学会】【2026-12-03】「JPHCS」掲載論文のお知らせ(2026年11月出版）</title><link>https://www.jsphcs.jp/publications/jphcs/overview/new-articles-2/</link><description>「JPHCS」掲載論文のお知らせ(2026年11月出版）</description><guid isPermaLink="false">https://www.jsphcs.jp/publications/jphcs/overview/new-articles-2/#20261203</guid><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-02】2026.12.02認定制度のお知らせ「NST専門療法士」 2026年度認定試験合格者の発表について</title><link>https://www.jspen.or.jp/news/certification-news/「nst専門療法士」-2026年度認定試験合格者の発表につ</link><description>2026.12.02認定制度のお知らせ「NST専門療法士」 2026年度認定試験合格者の発表について</description><guid isPermaLink="false">https://www.jspen.or.jp/news/certification-news/「nst専門療法士」-2026年度認定試験合格者の発表につ#20261202</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-01】2026.12.01お知らせ【メンテナンス終了しました】会員マイページ サーバーメンテナンスについて</title><link>https://www.jspen.or.jp/news/information/【12-1（火）1000～1500】会員マイページ-サーバーメンテ</link><description>2026.12.01お知らせ【メンテナンス終了しました】会員マイページ サーバーメンテナンスについて</description><guid isPermaLink="false">https://www.jspen.or.jp/news/information/【12-1（火）1000～1500】会員マイページ-サーバーメンテ#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-01】2026.12.01部会のお知らせ医薬品経腸栄養剤の適正使用に向けての提言 ― 薬剤師に求められる役割 ―</title><link>https://www.jspen.or.jp/news/subcommittee-news/医薬品経腸栄養剤の適正使用に向けての提言-―-薬</link><description>2026.12.01部会のお知らせ医薬品経腸栄養剤の適正使用に向けての提言 ― 薬剤師に求められる役割 ―</description><guid isPermaLink="false">https://www.jspen.or.jp/news/subcommittee-news/医薬品経腸栄養剤の適正使用に向けての提言-―-薬#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-01】2026.12.01お知らせ第45回（2030年）学術集会会長選挙について</title><link>https://www.jspen.or.jp/news/information/第45回（2030年）学術集会会長選挙について</link><description>2026.12.01お知らせ第45回（2030年）学術集会会長選挙について</description><guid isPermaLink="false">https://www.jspen.or.jp/news/information/第45回（2030年）学術集会会長選挙について#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-01】2026.12.01お知らせ【JSPEN会員投票】第4回 患者さんのための見た目にも美味しい病院食コンテスト</title><link>https://www.jspen.or.jp/news/information/【jspen会員投票】第4回-患者さんのための見た目にも</link><description>2026.12.01お知らせ【JSPEN会員投票】第4回 患者さんのための見た目にも美味しい病院食コンテスト</description><guid isPermaLink="false">https://www.jspen.or.jp/news/information/【jspen会員投票】第4回-患者さんのための見た目にも#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-01】2026.12.01お知らせ2027年度 ESPEN年会費割引（ESPEN Blockmembership）のご案内</title><link>https://www.jspen.or.jp/news/information/2027年度-espen年会費割引（espen-blockmembership）のご案内</link><description>2026.12.01お知らせ2027年度 ESPEN年会費割引（ESPEN Blockmembership）のご案内</description><guid isPermaLink="false">https://www.jspen.or.jp/news/information/2027年度-espen年会費割引（espen-blockmembership）のご案内#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本消化管学会】【2026-12-01】第27回日本消化管学会教育講演会について</title><link>https://jpn-ga.or.jp/blog/ct_gakujutsu-kyoiku-shukai/11336/</link><description>第27回日本消化管学会教育講演会について</description><guid isPermaLink="false">https://jpn-ga.or.jp/blog/ct_gakujutsu-kyoiku-shukai/11336/#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本消化管学会】【2026-12-01】第23回日本消化管学会総会学術集会</title><link>https://jpn-ga.or.jp/blog/ct_gakujutsu-kyoiku-shukai/11331/</link><description>第23回日本消化管学会総会学術集会</description><guid isPermaLink="false">https://jpn-ga.or.jp/blog/ct_gakujutsu-kyoiku-shukai/11331/#20261201</guid><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本高次脳機能学会】【2026-12-04】第51回日本高次脳機能学会学術総会は2027年６月に幕張メッセにて開催されます（INSとの共同開催となります）</title><link>https://www.c-linkage.co.jp/inschiba2027/</link><description>第51回日本高次脳機能学会学術総会は2027年６月に幕張メッセにて開催されます（INSとの共同開催となります）</description><guid isPermaLink="false">https://www.c-linkage.co.jp/inschiba2027/#20261204</guid><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本循環器学会】【2026-12-02】第23回・第24回 PCASセミナー終了報告および当日の写真公開について</title><link>https://www.j-circ.or.jp/topics/itc_20261201/</link><description>第23回・第24回 PCASセミナー終了報告および当日の写真公開について</description><guid isPermaLink="false">https://www.j-circ.or.jp/topics/itc_20261201/#20261202</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item></channel></rss>
+ホームページ：個人遺伝情報ガイドラインと生命倫理</description><guid isPermaLink="false">https://www.jspho.org/files/oshirase/20261202.pdf#20261202</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本医療薬学会】【2026-12-03】「JPHCS」掲載論文のお知らせ(2026年11月出版）</title><link>https://www.jsphcs.jp/publications/jphcs/overview/new-articles-2/</link><description>「JPHCS」掲載論文のお知らせ(2026年11月出版）</description><guid isPermaLink="false">https://www.jsphcs.jp/publications/jphcs/overview/new-articles-2/#20261203</guid><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-02】2026.12.02認定制度のお知らせ「NST専門療法士」 2026年度認定試験合格者の発表について</title><link>https://www.jspen.or.jp/news/certification-news/「nst専門療法士」-2026年度認定試験合格者の発表につ</link><description>2026.12.02認定制度のお知らせ「NST専門療法士」 2026年度認定試験合格者の発表について</description><guid isPermaLink="false">https://www.jspen.or.jp/news/certification-news/「nst専門療法士」-2026年度認定試験合格者の発表につ#20261202</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本高次脳機能学会】【2026-12-04】第51回日本高次脳機能学会学術総会は2027年６月に幕張メッセにて開催されます（INSとの共同開催となります）</title><link>https://www.c-linkage.co.jp/inschiba2027/</link><description>第51回日本高次脳機能学会学術総会は2027年６月に幕張メッセにて開催されます（INSとの共同開催となります）</description><guid isPermaLink="false">https://www.c-linkage.co.jp/inschiba2027/#20261204</guid><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本循環器学会】【2026-12-02】第23回・第24回 PCASセミナー終了報告および当日の写真公開について</title><link>https://www.j-circ.or.jp/topics/itc_20261201/</link><description>第23回・第24回 PCASセミナー終了報告および当日の写真公開について</description><guid isPermaLink="false">https://www.j-circ.or.jp/topics/itc_20261201/#20261202</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item></channel></rss>
