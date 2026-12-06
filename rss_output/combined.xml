@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>学会RSS統合</title><link>https://example.com/rss_output/combined.xml</link><description>複数フィードを統合したマスターRSS</description><atom:link href="https://example.com/rss_output/combined.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sat, 05 Dec 2026 19:07:45 +0000</lastBuildDate><item><title>【日本小児・血液がん学会】【2026-12-03】第37回日本産婦人科・新生児血液学会学術集会のご案内
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>学会RSS統合</title><link>https://example.com/rss_output/combined.xml</link><description>複数フィードを統合したマスターRSS</description><atom:link href="https://example.com/rss_output/combined.xml" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><language>ja</language><lastBuildDate>Sun, 06 Dec 2026 01:32:43 +0000</lastBuildDate><item><title>【日本小児・血液がん学会】【2026-12-03】第37回日本産婦人科・新生児血液学会学術集会のご案内
 テーマ「臨床の問いから母と子の未来へ」
 会期：2027年6月4日（金）より5日（土）まで
 会場：東大寺総合文化センター
@@ -25,68 +25,4 @@ E-mail：jsognh37@c-linkage.co.jp</title><link>https://c-linkage.co.jp/jsognh37/
 株式会社コンベンションリンケージ内
 〒604-8162 京都市中京区烏丸通六角下る七観音町634
 TEL：075-231-6357　FAX：075-231-6354
-E-mail：jsognh37@c-linkage.co.jp</description><guid isPermaLink="false">https://c-linkage.co.jp/jsognh37/#20261203</guid><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本小児・血液がん学会】【2026-12-02】日本医学会からのお知らせ
-令和8年11月30日付メールにて
-厚生労働省大臣官房厚生科学課、医政局研究開発政策課より周知依頼
-平素より大変お世話になっております。厚生労働省大臣官房厚生科学課、医政局研究開発政策課です。
-今般、令和8年8月27日に告示された「人を対象とする生命科学・医学系研究に関する倫理指針の一部を改正する件」（令和8年文部科学省・厚生労働省・経済産業省告示第１号）に伴い、本日付で「人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」が改訂されましたのでご連絡致します。
-ご了知の上、関係者等に周知徹底を図るとともに、その実施に遺漏なきようご配慮願います。
-・人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」の一部改訂について
-【以下、参考】
-各種倫理指針等は厚生労働省HPに掲載しておりますので適宜ご参照ください。
-○研究に関する指針について
-【お問合せ先】
-厚生労働省　研究倫理指針事務局
-〒100-8916　東京都千代田区霞が関1-2-2
-Tel：03-5353-1111(代表）
-E-mail：ethics@mhlw.go.jp
-【指針運用窓口】
-指針の運用に関する質問等がある場合、以下に掲げる３省の指針運用窓口のいずれにおいても受け付けます。
-なお、指針の本文やガイダンスなど、本件に関する一連の資料を以下の３省のホームページに掲載しておりますので、御参照ください。
-○文部科学省研究振興局ライフサイエンス課生命倫理・安全対策室
-住所：〒100-8959 東京都千代田区霞が関3-2-2
-電話：03-5253-4111（代表）
-E-mail：bio-med@mext.go.jp
-ホームページ：人を対象とする生命科学・医学系研究
-○厚生労働省大臣官房厚生科学課、医政局研究開発政策課
-住所：〒100-8916 東京都千代田区霞が関1-2-2
-電話：03-5253-1111（代表）
-E-mail：ethics@mhlw.go.jp
-ホームページ：研究に関する指針について
-○経済産業省商務・サービスグループヘルスケア産業課
-住所：〒100-8901 東京都千代田区霞が関1-3-1
-電話：03-3501-1511（代表）
-E-mail：bzl-ethics@meti.go.jp
-ホームページ：個人遺伝情報ガイドラインと生命倫理</title><link>https://www.jspho.org/files/oshirase/20261202.pdf</link><description>日本医学会からのお知らせ
-令和8年11月30日付メールにて
-厚生労働省大臣官房厚生科学課、医政局研究開発政策課より周知依頼
-平素より大変お世話になっております。厚生労働省大臣官房厚生科学課、医政局研究開発政策課です。
-今般、令和8年8月27日に告示された「人を対象とする生命科学・医学系研究に関する倫理指針の一部を改正する件」（令和8年文部科学省・厚生労働省・経済産業省告示第１号）に伴い、本日付で「人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」が改訂されましたのでご連絡致します。
-ご了知の上、関係者等に周知徹底を図るとともに、その実施に遺漏なきようご配慮願います。
-・人を対象とする生命科学・医学系研究に関する倫理指針ガイダンス」の一部改訂について
-【以下、参考】
-各種倫理指針等は厚生労働省HPに掲載しておりますので適宜ご参照ください。
-○研究に関する指針について
-【お問合せ先】
-厚生労働省　研究倫理指針事務局
-〒100-8916　東京都千代田区霞が関1-2-2
-Tel：03-5353-1111(代表）
-E-mail：ethics@mhlw.go.jp
-【指針運用窓口】
-指針の運用に関する質問等がある場合、以下に掲げる３省の指針運用窓口のいずれにおいても受け付けます。
-なお、指針の本文やガイダンスなど、本件に関する一連の資料を以下の３省のホームページに掲載しておりますので、御参照ください。
-○文部科学省研究振興局ライフサイエンス課生命倫理・安全対策室
-住所：〒100-8959 東京都千代田区霞が関3-2-2
-電話：03-5253-4111（代表）
-E-mail：bio-med@mext.go.jp
-ホームページ：人を対象とする生命科学・医学系研究
-○厚生労働省大臣官房厚生科学課、医政局研究開発政策課
-住所：〒100-8916 東京都千代田区霞が関1-2-2
-電話：03-5253-1111（代表）
-E-mail：ethics@mhlw.go.jp
-ホームページ：研究に関する指針について
-○経済産業省商務・サービスグループヘルスケア産業課
-住所：〒100-8901 東京都千代田区霞が関1-3-1
-電話：03-3501-1511（代表）
-E-mail：bzl-ethics@meti.go.jp
-ホームページ：個人遺伝情報ガイドラインと生命倫理</description><guid isPermaLink="false">https://www.jspho.org/files/oshirase/20261202.pdf#20261202</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本医療薬学会】【2026-12-03】「JPHCS」掲載論文のお知らせ(2026年11月出版）</title><link>https://www.jsphcs.jp/publications/jphcs/overview/new-articles-2/</link><description>「JPHCS」掲載論文のお知らせ(2026年11月出版）</description><guid isPermaLink="false">https://www.jsphcs.jp/publications/jphcs/overview/new-articles-2/#20261203</guid><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本栄養治療学会】【2026-12-02】2026.12.02認定制度のお知らせ「NST専門療法士」 2026年度認定試験合格者の発表について</title><link>https://www.jspen.or.jp/news/certification-news/「nst専門療法士」-2026年度認定試験合格者の発表につ</link><description>2026.12.02認定制度のお知らせ「NST専門療法士」 2026年度認定試験合格者の発表について</description><guid isPermaLink="false">https://www.jspen.or.jp/news/certification-news/「nst専門療法士」-2026年度認定試験合格者の発表につ#20261202</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本高次脳機能学会】【2026-12-04】第51回日本高次脳機能学会学術総会は2027年６月に幕張メッセにて開催されます（INSとの共同開催となります）</title><link>https://www.c-linkage.co.jp/inschiba2027/</link><description>第51回日本高次脳機能学会学術総会は2027年６月に幕張メッセにて開催されます（INSとの共同開催となります）</description><guid isPermaLink="false">https://www.c-linkage.co.jp/inschiba2027/#20261204</guid><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本循環器学会】【2026-12-02】第23回・第24回 PCASセミナー終了報告および当日の写真公開について</title><link>https://www.j-circ.or.jp/topics/itc_20261201/</link><description>第23回・第24回 PCASセミナー終了報告および当日の写真公開について</description><guid isPermaLink="false">https://www.j-circ.or.jp/topics/itc_20261201/#20261202</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate></item></channel></rss>
+E-mail：jsognh37@c-linkage.co.jp</description><guid isPermaLink="false">https://c-linkage.co.jp/jsognh37/#20261203</guid><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本医療薬学会】【2026-12-03】「JPHCS」掲載論文のお知らせ(2026年11月出版）</title><link>https://www.jsphcs.jp/publications/jphcs/overview/new-articles-2/</link><description>「JPHCS」掲載論文のお知らせ(2026年11月出版）</description><guid isPermaLink="false">https://www.jsphcs.jp/publications/jphcs/overview/new-articles-2/#20261203</guid><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate></item><item><title>【日本高次脳機能学会】【2026-12-04】第51回日本高次脳機能学会学術総会は2027年６月に幕張メッセにて開催されます（INSとの共同開催となります）</title><link>https://www.c-linkage.co.jp/inschiba2027/</link><description>第51回日本高次脳機能学会学術総会は2027年６月に幕張メッセにて開催されます（INSとの共同開催となります）</description><guid isPermaLink="false">https://www.c-linkage.co.jp/inschiba2027/#20261204</guid><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate></item></channel></rss>
